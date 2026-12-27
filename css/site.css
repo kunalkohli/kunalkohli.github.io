@@ -291,6 +291,20 @@ code, pre { font-family: var(--mono); }
    exceed the list's margin-bottom, since the two collapse to the larger. */
 .smartrouter-post .post-content :is(ul, ol) + p { margin-top: 1.65em; }
 .smartrouter-post .post-content :is(h2, h3) { margin-top: 1.4em; margin-bottom: .55em; }
+/* Sunstead: native radio controls keep the comparison usable without scripts. */
+.sunstead-floors { min-width: 0; padding: 0; margin: 1.5em 0; border: 0; }
+.sunstead-floors legend { padding: 0; margin-bottom: 10px; font: 600 14px/1.5 var(--display); color: var(--ink); }
+.sunstead-floors label {
+  display: inline-block; width: calc(50% - .5em); padding: 9px 4px; cursor: pointer;
+  font: 13px/1.5 var(--mono); text-align: center; border-radius: 6px; border: 1px solid var(--line);
+}
+.sunstead-floors label strong { display: block; font-size: 16px; }
+.sunstead-floors input:checked + label { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
+.sunstead-floors input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: 3px; }
+.sunstead-floors figure { margin: 12px 0 0; }
+.sunstead-floors figcaption { margin-top: 8px; line-height: 1.6; }
+.sunstead-floors #sunstead-3:checked ~ div .floor-15,
+.sunstead-floors #sunstead-15:checked ~ div .floor-3 { display: none; }
 .post-content .diagram-error { color: var(--muted); font-size: 12px; }
 .post-content .attack-player { margin: 30px 0; }
 .end-note {
